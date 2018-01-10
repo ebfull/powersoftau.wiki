@@ -16,7 +16,7 @@ The ceremony succeeds so long as at least one person's toxic waste is destroyed.
 * You may want to use an auditable process for computing your `response` file which reduces the risk of the machine being backdoored.
 * You may want to use someone else's code. As an example, check out devrandom's build process for the powersoftau code which uses an old version of the Rust compiler compiled from pure C.
 
-Of course, you can just keep it simple too and just run the code and restart your computer after you've sent the `response` file, if you think your machine is not compromised. What's important is that there is diversity in the approaches people take, so that there are fewer ways an adversary could compromise everyone's participation.
+Of course, you can just keep it simple too and just run the code and restart your computer after you've sent the `response` file, if you think your machine is not compromised. What's important is that there is diversity in the approaches people take, so that there are fewer ways an adversary could compromise everyone's contribution.
 
 We ask that participants write an attestation afterwards describing what they did and any pertinent hashes of files or code involved. PGP signing and posting to the zapps-wg mailing list is preferred.
 
