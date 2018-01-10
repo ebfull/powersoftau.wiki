@@ -18,7 +18,7 @@ The ceremony succeeds so long as at least one person's toxic waste is destroyed.
 
 Of course, you can just keep it simple too and just run the code and restart your computer after you've sent the `response` file, if you think your machine is not compromised. What's important is that there is diversity in the approaches people take, so that there are fewer ways an adversary could compromise everyone's participation.
 
-We generally ask that participants write an attestation afterwards describing what they did and any pertinent hashes of files or code involved. PGP signing and posting to the zapps-wg mailing list is preferred.
+We ask that participants write an attestation afterwards describing what they did and any pertinent hashes of files or code involved. PGP signing and posting to the zapps-wg mailing list is preferred.
 
 ## How does the code work?
 Let's say that you've been sent the `challenge` file. The code is [on github](https://github.com/ebfull/powersoftau). Grab it, and put the `challenge` file in that directory.
