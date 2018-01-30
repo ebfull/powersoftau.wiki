@@ -7,16 +7,22 @@ So, you want to participate in the **Powers of Tau** ceremony? This is a guide t
 * **How do I participate?** The ceremony is currently coordinated by Sean Bowe. If you're comfortable, you can publicly request to participate on the [`zapps-wg` mailing list](https://lists.z.cash.foundation/mailman/listinfo/zapps-wg). You can also privately contact Sean (`sean@z.cash`) to request to participate.
 
 ## What's the process like?
-When it's your turn, you'll be sent a `challenge` file that's about 1.2 GB in size. You need to run a [program written in Rust](https://github.com/ebfull/powersoftau) on this `challenge` file. This program will randomly sample some information (called the toxic waste), perform a computation, and spit out a `response` file. Then, you have to upload the `response` file to us. We'll send instructions for that as well.
+When it's your turn, you'll be sent a `challenge` file that's about 1.2 GB in size. You need to run a program on this challenge file, and for that you have a few options:
+
+* There is a [program written in Rust](https://github.com/ebfull/powersoftau) that you can use. You can compile this using the [Rust compiler](https://www.rust-lang.org/).
+* You can also compile that program using an [alternative Rust compiler and build process](https://github.com/devrandom/powersoftau/wiki/Trusted-build-instructions-via-mrustc).
+* You can also use an independent [Go implementation](https://github.com/FiloSottile/powersoftau) of the software.
+
+These programs randomly sample some information (called the toxic waste), read in the `challenge` file, perform a computation, and spit out a `response` file. Then, you have to upload the `response` file to us. We'll send instructions for that as well.
 
 The ceremony succeeds so long as at least one person's toxic waste is destroyed. Some participants might be convinced it's destroyed just by restarting their computer afterward. Others may want to go further:
 
 * You might want to destroy the computer afterward.
 * You may want to use DVDs to form an air gap for communicating with the machine.
 * You may want to use an auditable process for computing your `response` file which reduces the risk of the machine being backdoored.
-* You may want to use someone else's code. As an example, check out devrandom's build process for the powersoftau code which uses an old version of the Rust compiler compiled from pure C.
+* You may want to use someone else's code, or write your own code!
 
-Of course, you can just keep it simple too and just run the code and restart your computer after you've sent the `response` file, if you think your machine is not compromised. What's important is that there is diversity in the approaches people take, so that there are fewer ways an adversary could compromise everyone's contribution.
+Of course, you can just keep it simple too and just run the standard Rust implementation and restart your computer after you've sent the `response` file, if you think your machine is not compromised. What's important is that there is diversity in the approaches people take, so that there are fewer ways an adversary could compromise everyone's contribution.
 
 We ask that participants write an attestation afterwards describing what they did and any pertinent hashes of files or code involved. PGP signing and posting to the zapps-wg mailing list is preferred.
 
